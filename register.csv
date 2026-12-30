@@ -1,0 +1,11 @@
+number,kind,received,days_paused,last_day,answered,days_to_spare,decision
+01,subject access,2026-09-14,0,2026-10-14,2026-10-01,13,"Share, with one other child taken out"
+02,educational record,2026-10-12,0,2026-11-09,2026-11-04,5,Share
+03,subject access,2026-09-30,0,2026-10-30,2026-10-20,10,"Share, with two other pupils taken out"
+04,subject access,2026-10-05,0,2026-11-05,2026-10-14,22,Refuse
+05,subject access,2026-11-03,6,2026-12-09,2026-12-01,8,"Ask who he is, then share"
+06,freedom of information,2026-09-21,0,2026-10-19,2026-10-13,6,"Share the numbers, hide the tiny ones"
+07,freedom of information,2026-11-23,0,2027-01-04,2026-12-09,26,Share
+08,freedom of information,2026-11-09,0,2026-12-07,2026-11-18,19,Refuse
+09,subject access,2026-11-30,0,2026-12-30,2026-12-03,27,Share
+10,subject access,2026-10-19,0,2026-11-19,2026-11-12,7,"Share some, hold some back, and say carefully what we can"
