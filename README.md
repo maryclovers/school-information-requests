@@ -38,4 +38,4 @@ python redact.py          # makes the redacted PDFs again
 python -m pytest          # needs pdftotext, which comes with poppler
 ```
 
-Written by Clovers Akitoye with AI-assisted research, drafting and code.
+Written by Clovers Akitoye.
