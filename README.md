@@ -28,7 +28,7 @@ Names are the easy part. "His cousin in Year 5" had to go as well, and no comput
 
 ## Before you copy any of this
 
-I am not a lawyer. The rules are from the Information Commissioner's Office and gov.uk, for England, as I read them in December 2026, and some of them were changing because of the Data (Use and Access) Act 2025. The links are in each case. The school, the people and the term dates are invented, and a real school should put its own dates in and ask its data protection officer.
+I am not a lawyer. The rules are from the Information Commissioner's Office and gov.uk, for England, as they stood in December 2026, and some of them were changing because of the Data (Use and Access) Act 2025. The links are in each case. The school, the people and the term dates are invented, and a real school should put its own dates in and ask its data protection officer.
 
 ## Run it
 
