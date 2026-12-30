@@ -1,4 +1,4 @@
-# Information requests at a made-up school
+# School Information Requests
 
 A mum rings the school and says "I want to see whatever you wrote down about it". She does not know it, and whoever picked up the phone might not know it either, but she has just made a legal request and the school has a month to answer. There are other children's names in that file. Somebody has to work out what she can have, take the rest out properly and write back like a human being.
 
